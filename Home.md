@@ -1,4 +1,4 @@
-#Welcome to the Accenture wiki!
+# Welcome to the Accenture wiki!
 A contract manufacturing (CM) company that manufactures electronic circuit 
 boards for arge OEMS (Original Equipment Manufacturers). The OEMS design the hardware and circuits,
 the CMS build the boards using the designs provided. The CMS use state-of-the-art nufacturing assembly 
